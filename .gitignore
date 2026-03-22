@@ -1,0 +1,14 @@
+# Binaries
+ipl-auction
+/bin/
+
+# Environment — never commit real credentials
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
